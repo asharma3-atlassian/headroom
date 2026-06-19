@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "headroom": {
+      "command": "/opt/homebrew/bin/headroom",
+      "args": [
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "HEADROOM_PROXY_URL": "http://127.0.0.1:8787"
+      }
+    }
+  }
+}

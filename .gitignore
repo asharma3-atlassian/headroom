@@ -1,0 +1,15 @@
+# Logs
+*.log
+event_hooks.log
+
+# Session data
+sessions/
+
+# Lock files
+*.lock
+
+# OS files
+.DS_Store
+
+# Binary files
+bin/

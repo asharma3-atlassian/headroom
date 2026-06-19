@@ -1,0 +1,60 @@
+
+# 2026-05-06 13:38:25.946061
++Publish the skill from ./my-new-skill/SKILL.md
+
+# 2026-05-06 13:41:12.861927
++Publish the skill from ./my-new-skill/SKILL.md
+
+# 2026-05-06 13:50:19.894031
++list all the rovo skills 
+
+# 2026-05-06 15:04:30.547998
++publish the skill
+
+# 2026-05-06 15:05:25.930764
++Publish the skill from ./my-new-skill/SKILL.md
+
+# 2026-06-18 20:33:00.431427
++analyse this current repo and build a skill for rovodev which will ask user to use this skill on start of rovodev or can be added as mcp server, this will help tokens for users.
+
+# 2026-06-18 20:51:40.427042
++/yolo
+
+# 2026-06-18 20:51:50.705320
++/yolo
+
+# 2026-06-18 20:53:06.588358
++4 but can you also publish this as rovo skill so that others can also use it?
+
+# 2026-06-19 11:54:47.085876
++this is headroom, which will help in reduction of tokens, I have rovodev acli running, I want to integrate headroom into rovodev acli and I want to use the MCP approach and I think is support is provided by headroom. can you please make all the necessary changes
+
+# 2026-06-19 12:07:40.148599
++will i be able to use this on start of new acli rovodev session?
+
+# 2026-06-19 12:10:37.688060
++1
+
+# 2026-06-19 12:11:21.783915
++2
+
+# 2026-06-19 13:02:28.518255
++create a new brach, commit and push the changes
+
+# 2026-06-19 13:02:58.159556
++WorkerFailed: Worker raised exception: RuntimeError("Client failed to connect: [Errno 2] No such file or directory: 'headroom'") 
+
+# 2026-06-19 13:03:52.948183
++create a new brach, commit and push the changes
+
+# 2026-06-19 13:14:55.762199
++commit all, this is the repo, https://github.com/chopratejas/headroom
+
+# 2026-06-19 13:40:02.655730
++help setup github. give me the ssh key
+
+# 2026-06-19 13:44:10.150831
++1
+
+# 2026-06-19 13:46:19.909005
++ssh is configured, give name from your side whatever is relevant
